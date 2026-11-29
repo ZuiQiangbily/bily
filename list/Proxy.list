@@ -42,6 +42,10 @@ DOMAIN-SUFFIX,autodesk.com
 
 DOMAIN-SUFFIX,olived.app
 
+#YouTube字幕
+DOMAIN-SUFFIX,api.openai.com
+DOMAIN-SUFFIX,translate-pa.googleapis.com
+
 
 #磁力搜索
 DOMAIN-SUFFIX,bt4gprx.com
